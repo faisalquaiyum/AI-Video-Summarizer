@@ -61,4 +61,4 @@ MIT License
 
 ## Author
 
-Faisal
+Md Faisal Quaiyum
